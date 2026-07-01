@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Data
+*.csv
+*.parquet
+*.feather
+*.xlsx
+*.xls
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Reports
+reports/figures/*.png
+reports/figures/*.svg
+reports/figures/*.jpg
